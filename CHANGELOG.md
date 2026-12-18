@@ -1,4 +1,9 @@
 # Changelog
+## Unreleased
+
+### Changed
+- `key-assignment` now defaults to `dynamic` (it falls back to `static` when `overwrite` or `mixed-workload` is used). Use `key-assignment=static` for the previous behavior
+
 ## v3.3.0
 
 ### Added
