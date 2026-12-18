@@ -349,7 +349,7 @@ func createFile(tb testing.TB, fileName, fileContent string) *os.File {
 
 func testArgs(tb testing.TB, op string, endpoint string) *Config {
 	tb.Helper()
-	cmdline := generateValidCmdlineSetting("-requests=1", "-concurrency=1", "-endpoint="+endpoint, "-operation="+op, "-bucket=test", "-prefix=object")
+	cmdline := generateValidCmdlineSetting("-requests=1", "-concurrency=1", "-endpoint="+endpoint, "-operation="+op, "-bucket=test", "-prefix=object", "-key-assignment=static")
 	config, err := parse(cmdline)
 	if err != nil {
 		tb.Fatal(err)
